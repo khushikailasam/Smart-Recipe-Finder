@@ -1,0 +1,3 @@
+model,queries,hit_rate_1,hit_rate_5,hit_rate_10,mrr_10,response_time_ms
+Word2Vec,500,94.8,98.8,99.2,0.9649023809523809,5.734133094002573
+Contrastive,500,93.4,98.4,98.8,0.95465,3.4658857739991618
