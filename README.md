@@ -13,8 +13,10 @@ The system combines exact ingredient matching, Word2Vec embeddings, self-supervi
 
 | Particular | Details |
 |---|---|
-| Student | Khushi Kailasam |
+| Student 1 | Khushi Kailasam |
 | Roll Number | AP26122040024 |
+| Student 2 | Kandimalla Dikshitha |
+| Roll Number | AP26122040022 |
 | Programme | M.Tech |
 | Course | AML505 - Advanced Python Programming Lab |
 | Supervisor | Dr. Soma Chatterjee |
@@ -143,9 +145,12 @@ The recommendation system was developed through the following stages:
 
 Used for ingredient representation learning, baseline development and recommendation experiments.
 
-- Original recipe records: 125,164
-- Cleaned recipe records: 121,825
-- Model training corpus: 121,613 recipes
+| Parameter | Value |
+|---|---:|
+| Original recipe records | 125,164 |
+| Cleaned recipe records | 121,825 |
+| Model training corpus | 121,613 |
+| Ingredient embedding vocabulary | 11,119 |
 
 Dataset source:
 
@@ -155,10 +160,13 @@ https://eightportions.com/datasets/Recipes/
 
 Used for the final application, nutritional filtering and recipe discovery.
 
-- Original recipe records: 231,637
-- Successfully imported recipes: 231,354
-- Recipe ingredient entries: 2,094,988
-- User interaction records: 1,132,367
+| Parameter | Value |
+|---|---:|
+| Original recipe records | 231,637 |
+| Successfully imported recipes | 231,354 |
+| Recipe ingredient entries | 2,094,988 |
+| User interaction records | 1,132,367 |
+| Recipes with calorie information | 231,354 |
 
 Dataset source:
 
@@ -174,25 +182,32 @@ Food.com nutrient values are retained according to the dataset's original repres
 
 ### Word2Vec
 
-- Architecture: Skip-gram
-- Embedding dimensions: 100
-- Context window: 10
-- Training epochs: 30
-- Vocabulary size: 11,119
+| Parameter | Configuration |
+|---|---|
+| Architecture | Skip-gram |
+| Embedding dimensions | 100 |
+| Context window | 10 |
+| Training epochs | 30 |
+| Minimum token frequency | 5 |
+| Vocabulary size | 11,119 |
 
 ### Contrastive Learning Encoder
 
-- Input dimensions: 100
-- Hidden layer dimensions: 128
-- Output embedding dimensions: 64
-- Activation function: ReLU
-- Optimiser: Adam
-- Learning rate: 0.001
-- Triplet loss margin: 0.3
-- Batch size: 256
-- Training epochs: 20
+| Parameter | Configuration |
+|---|---|
+| Input dimensions | 100 |
+| Hidden layer dimensions | 128 |
+| Output embedding dimensions | 64 |
+| Activation function | ReLU |
+| Optimiser | Adam |
+| Learning rate | 0.001 |
+| Triplet loss margin | 0.3 |
+| Batch size | 256 |
+| Training epochs | 20 |
 
 The contrastive encoder produces compact recipe representations for efficient semantic retrieval.
+
+The trained models, encoder weights and generated embeddings are included in the `models/` directory.
 
 ---
 
@@ -207,6 +222,10 @@ The contrastive encoder produces compact recipe representations for efficient se
 | Average recipe ingredient coverage | 62.24% | 68.19% |
 
 The enhanced ranking method prioritised recipes that could be prepared with fewer additional ingredients.
+
+- Complete recipe coverage increased by 6.2 times.
+- Mean missing ingredients decreased by approximately 32.67%.
+- Average recipe ingredient coverage increased by 5.95 percentage points.
 
 ### Exact Retrieval Optimisation
 
@@ -248,6 +267,18 @@ These results were obtained from individual research experiments. They do not re
 ```text
 Smart-Recipe-Finder/
 |
+|-- models/
+|   |-- word2vec.model
+|   |-- ingredient_embeddings.npy
+|   |-- embedding_vocabulary.json
+|   |-- contrastive_model.pt
+|   |-- contrastive_weights.npz
+|   |-- recipe_embeddings.npy
+|   |-- recipe_embedding_ids.npy
+|   |-- foodcom_embeddings.npz
+|   |-- dataset_splits.json
+|   |-- Training and evaluation artefacts
+|
 |-- research/
 |   |-- advanced.py
 |   |-- baseline.py
@@ -265,6 +296,8 @@ Smart-Recipe-Finder/
 |   |-- Additional research scripts
 |
 |-- results/
+|   |-- Experimental evaluation results
+|
 |-- templates/
 |   |-- index.html
 |
@@ -284,13 +317,13 @@ Smart-Recipe-Finder/
 - pip
 - Internet browser
 - Required recipe databases
-- Trained model artefacts
+- Trained model artefacts (included in the repository)
 
 ### Step 1: Download the Repository
 
 Download the source code using the Code button and Download ZIP option.
 
-Alternatively:
+Alternatively, clone the repository:
 
 ```bash
 git clone https://github.com/khushikailasam/Smart-Recipe-Finder.git
@@ -321,17 +354,26 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Step 4: Prepare Datasets and Models
+### Step 4: Prepare Datasets and Databases
 
-Download the referenced datasets and prepare the SQLite databases using the research scripts.
+The trained machine learning models, encoder weights and embeddings are included in the `models/` directory.
 
-The application also requires the trained model artefacts and generated recipe embeddings.
+The original datasets and generated SQLite databases are excluded due to their large file sizes.
 
-Database and model setup documentation will be provided separately.
+Download the datasets from the sources listed in the Datasets section and prepare the required databases using the research scripts.
+
+Database files referenced by the recommendation engines:
+
+- `data/foodcom.db`
+- `data/recipes.db`
+
+The generated databases must be compatible with the uploaded model embeddings and recipe ID mappings.
+
+Database preparation is required before launching the application.
 
 ### Step 5: Launch the Application
 
-After completing database and model setup, run:
+After completing the database setup, run:
 
 ```bash
 python app.py
@@ -390,18 +432,42 @@ DOI: https://doi.org/10.62411/faith.3048-3719-98
 - Nutritional information depends on the original dataset.
 - Allergen filtering is based on available ingredient descriptions and cannot guarantee allergen safety or absence of cross-contamination.
 - The application is intended for academic research and demonstration.
-- Large datasets, databases and trained model artefacts require separate setup.
+- Trained machine learning models and embeddings are included in the repository.
+- Large datasets and SQLite databases require separate preparation.
+- The repository contains the source code, research implementation, trained models and experimental results.
+- The application requires database setup before it can be executed on a new system.
 
 ---
 
-## Author
+## Authors
 
-**Khushi Kailasam**
+This project was collaboratively developed by:
 
-M.Tech | SRM University - Andhra Pradesh
+| Name | Roll Number |
+|---|---|
+| Khushi Kailasam | AP26122040024 |
+| Kandimalla Dikshitha | AP26122040022 |
 
-GitHub: https://github.com/khushikailasam
+**Programme:** M.Tech
+
+**Institution:** SRM University - Andhra Pradesh
+
+**Course:** AML505 - Advanced Python Programming Lab
+
+### Project Supervisor
+
+**Dr. Soma Chatterjee**
+
+SRM University - Andhra Pradesh
 
 ---
 
-Developed as part of the Advanced Python Programming Lab academic research project, 2026.
+## Acknowledgements
+
+We express our sincere gratitude to our project supervisor, Dr. Soma Chatterjee, for the guidance, encouragement and academic support provided throughout the development of this project.
+
+We also acknowledge the researchers and dataset contributors whose work provided the foundation for our recipe recommendation system.
+
+---
+
+Developed collaboratively as part of the Advanced Python Programming Lab academic research project at SRM University - Andhra Pradesh, 2026.
