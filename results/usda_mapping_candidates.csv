@@ -1,0 +1,96 @@
+ingredient,fdc_id,description,calories,protein,carbohydrates,fat
+water,174158,"Water, bottled, generic",0.0,0.0,0.0,0.0
+water,173657,"Water, bottled, non-carbonated, NAYA",0.0,0.0,0.0,0.0
+water,171926,"Water, non-carbonated, bottles, natural fruit flavors, sweetened with low calorie sweetener",1.0,0.0,0.13,0.0
+water,171940,"Water, with corn syrup and/or sugar and low calorie sweetener, fruit flavored",18.0,0.0,4.5,0.0
+kosher salt,173468,"Salt, table",0.0,0.0,0.0,0.0
+vegetable oil,171033,"Oil, vegetable, Natreon canola, high stability, non trans, high oleic (70%)",884.0,0.0,0.0,100.0
+vegetable oil,172370,"Oil, vegetable, soybean, refined",884.0,0.0,0.0,100.0
+vegetable oil,171426,"Oil, soybean lecithin",763.0,0.0,0.0,100.0
+vegetable oil,171411,"Oil, soybean, salad or cooking",884.0,0.0,0.0,100.0
+vegetable oil,171012,"Oil, soybean, salad or cooking, (partially hydrogenated)",884.0,0.0,0.0,100.0
+vegetable oil,173565,"Oil, soybean, salad or cooking, (partially hydrogenated) and cottonseed",884.0,0.0,0.0,100.0
+baking powder,172803,"Leavening agents, baking powder, double-acting, sodium aluminum sulfate",53.0,0.0,27.7,0.0
+baking powder,172804,"Leavening agents, baking powder, double-acting, straight phosphate",51.0,0.1,24.1,0.0
+baking powder,172805,"Leavening agents, baking powder, low-sodium",97.0,0.1,46.9,0.4
+baking soda,175040,"Leavening agents, baking soda",0.0,0.0,0.0,0.0
+ground cumin,170923,"Spices, cumin seed",375.0,17.81,44.24,22.27
+sour cream,171257,"Cream, sour, cultured",198.0,2.44,4.63,19.35
+sour cream,171256,"Cream, sour, reduced fat, cultured",135.0,2.94,4.26,12.0
+mayonnaise,171037,"Salad Dressing, mayonnaise, light, SMART BALANCE, Omega Plus light",333.0,1.53,9.39,34.18
+mayonnaise,167700,"Salad Dressing, mayonnaise-like, fat-free",84.0,0.2,15.5,2.7
+mayonnaise,168112,"Salad dressing, mayonnaise and mayonnaise-type, low calorie",263.0,0.9,23.9,19.0
+mayonnaise,171403,"Salad dressing, mayonnaise type, regular, with salt",250.0,0.65,14.78,21.6
+mayonnaise,171407,"Salad dressing, mayonnaise, imitation, milk cream",97.0,2.1,11.1,5.1
+mayonnaise,171406,"Salad dressing, mayonnaise, imitation, soybean",232.0,0.3,16.0,19.2
+mayonnaise,171408,"Salad dressing, mayonnaise, imitation, soybean without cholesterol",482.0,0.1,15.8,47.7
+mayonnaise,173594,"Salad dressing, mayonnaise, light",238.0,0.37,9.23,22.22
+mayonnaise,171009,"Salad dressing, mayonnaise, regular",680.0,0.96,0.57,74.85
+mayonnaise,171010,"Salad dressing, mayonnaise, soybean and safflower oil, with salt",717.0,1.1,2.7,79.4
+mayonnaise,171418,"Salad dressing, mayonnaise, soybean oil, without salt",717.0,1.1,2.7,79.4
+mayonnaise,171444,"Salad dressing, mayonnaise-type, light",158.0,0.65,16.4,10.0
+soy sauce,174279,Soy sauce made from hydrolyzed vegetable protein,60.0,7.0,7.84,0.51
+soy sauce,174278,Soy sauce made from soy (tamari),60.0,10.51,5.57,0.1
+soy sauce,174277,Soy sauce made from soy and wheat (shoyu),53.0,8.14,4.93,0.57
+soy sauce,172473,"Soy sauce made from soy and wheat (shoyu), low sodium",57.0,9.05,5.59,0.3
+soy sauce,172474,"Soy sauce, reduced sodium, made from hydrolyzed vegetable protein",90.0,8.19,14.44,0.31
+dijon mustard,172234,"Mustard, prepared, yellow",60.0,3.74,5.83,3.34
+cayenne pepper,170932,"Spices, pepper, red or cayenne",318.0,12.01,56.63,17.27
+ginger,169231,"Ginger root, raw",80.0,1.82,17.77,0.75
+garlic powder,171325,"Spices, garlic powder",331.0,16.55,72.73,0.73
+parmesan cheese,173452,"Cheese, parmesan, dry grated, reduced fat",265.0,20.0,1.37,20.0
+parmesan cheese,171247,"Cheese, parmesan, grated",420.0,28.42,13.91,27.84
+parmesan cheese,170848,"Cheese, parmesan, hard",392.0,35.75,3.22,25.0
+parmesan cheese,167705,"Cheese, parmesan, low sodium",451.0,41.6,3.7,29.99
+parmesan cheese,173431,"Cheese, parmesan, shredded",415.0,37.86,3.41,27.34
+cornstarch,169698,Cornstarch,381.0,0.26,91.27,0.05
+confectioners' sugar,169656,"Sugars, powdered",389.0,0.0,99.77,0.0
+thyme,173470,"Thyme, fresh",101.0,5.56,24.45,1.68
+thyme,170938,"Spices, thyme, dried",276.0,9.11,63.94,7.43
+canola oil,172336,"Oil, canola",884.0,0.0,0.0,100.0
+egg yolk,172184,"Egg, yolk, raw, fresh",322.0,15.86,3.59,26.54
+egg yolk,173421,"Egg, yolk, raw, frozen, pasteurized",296.0,15.53,0.81,25.6
+egg yolk,173436,"Egg, yolk, raw, frozen, salted, pasteurized",275.0,14.07,1.77,22.93
+egg yolk,173422,"Egg, yolk, raw, frozen, sugared, pasteurized",307.0,13.87,10.95,22.82
+worcestershire sauce,171610,"Sauce, worcestershire",77.0,0.0,19.17,0.0
+shallot,170499,"Shallots, raw",72.0,2.5,16.8,0.1
+ground nutmeg,171326,"Spices, nutmeg, ground",525.0,5.84,49.29,36.31
+red wine vinegar,172240,"Vinegar, red wine",19.0,0.04,0.27,0.0
+chives,169994,"Chives, raw",30.0,3.27,4.35,0.73
+red bell pepper,170108,"Peppers, sweet, red, raw",26.0,0.99,6.03,0.3
+chicken broth,171563,"Soup, chicken broth cubes, dry",198.0,14.6,23.5,4.7
+chicken broth,174566,"Soup, chicken broth cubes, dry, prepared with water",5.0,0.39,0.62,0.12
+chicken broth,171562,"Soup, chicken broth or bouillon, dry",267.0,16.66,18.01,13.88
+chicken broth,172924,"Soup, chicken broth or bouillon, dry, prepared with water",4.0,0.28,0.3,0.23
+chicken broth,171542,"Soup, chicken broth, canned, condensed",31.0,4.42,0.75,1.04
+chicken broth,174551,"Soup, chicken broth, canned, prepared with equal volume water",16.0,2.02,0.38,0.57
+chicken broth,172888,"Soup, chicken broth, less/reduced sodium, ready to serve",7.0,1.36,0.38,0.0
+chicken broth,171609,"Soup, chicken broth, low sodium, canned",16.0,2.0,1.2,0.6
+chicken broth,174536,"Soup, chicken broth, ready-to-serve",6.0,0.64,0.44,0.21
+chicken breast,173634,"Canada Goose, breast meat only, skinless, raw",133.0,24.31,0.0,4.02
+chicken breast,171077,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",120.0,22.5,0.0,2.62
+chicken breast,171509,"Chicken, broilers or fryers, breast, skinless, boneless, meat only, with added solution, raw",108.0,20.32,0.0,3.0
+chicken breast,174469,"Duck, wild, breast, meat only, raw",123.0,19.85,0.0,4.25
+chicken breast,174474,"Pheasant, breast, meat only, raw",133.0,24.37,0.0,3.25
+chicken breast,172829,"Quail, breast, meat only, raw",123.0,22.59,0.0,2.99
+chicken breast,172876,"Turkey, breast, from whole bird, meat only, with added solution, raw",102.0,21.54,0.14,1.66
+chicken breast,174515,"Turkey, retail parts, breast, meat only, raw",114.0,23.34,0.0,2.33
+chicken breast,174513,"Turkey, retail parts, breast, meat only, with added solution, raw",111.0,21.99,0.0,2.53
+chicken breast,171098,"Turkey, whole, breast, meat only, raw",114.0,23.66,0.14,1.48
+orange juice,169098,"Orange juice, raw (Includes foods for USDA's Food Distribution Program)",45.0,0.7,10.4,0.2
+lemon zest,167749,"Lemon peel, raw",47.0,1.5,16.0,0.3
+walnuts,170186,"Nuts, walnuts, black, dried",619.0,24.06,9.58,59.33
+walnuts,170594,"Nuts, walnuts, dry roasted, with salt added",643.0,14.29,17.86,60.71
+walnuts,170187,"Nuts, walnuts, english",654.0,15.23,13.71,65.21
+walnuts,170593,"Nuts, walnuts, glazed",500.0,8.28,47.59,35.71
+chili powder,171319,"Spices, chili powder",282.0,13.46,49.7,14.28
+balsamic vinegar,172241,"Vinegar, balsamic",88.0,0.49,17.03,0.0
+buttermilk,171274,"Milk, buttermilk, dried",387.0,34.3,49.0,5.78
+buttermilk,170874,"Milk, buttermilk, fluid, cultured, lowfat",40.0,3.31,4.79,1.07
+buttermilk,167697,"Milk, buttermilk, fluid, cultured, reduced fat",56.0,4.1,5.3,2.0
+buttermilk,172225,"Milk, buttermilk, fluid, whole",62.0,3.21,4.88,3.31
+bay leaves,170917,"Spices, bay leaf",313.0,7.61,74.97,8.36
+ground ginger,170926,"Spices, ginger, ground",335.0,8.98,71.62,4.24
+breadcrumbs,174928,"Bread, crumbs, dry, grated, plain",395.0,13.35,71.98,5.3
+breadcrumbs,172806,"Bread, crumbs, dry, grated, seasoned",383.0,14.13,68.49,5.48
+breadcrumbs,174924,"Bread, white, commercially prepared (includes soft bread crumbs)",266.0,8.85,49.42,3.33

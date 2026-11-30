@@ -1,0 +1,2941 @@
+[
+    {
+        "status": "complete_estimate",
+        "total_ingredients": 5,
+        "resolved_ingredients": 5,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 0,
+        "ingredient_coverage": 1.0,
+        "nutrient_coverage": {
+            "calories": 1.0,
+            "protein": 1.0,
+            "carbohydrates": 1.0,
+            "fat": 1.0,
+            "fiber": 1.0,
+            "sodium": 1.0
+        },
+        "totals": {
+            "calories": 223.5,
+            "protein": 3.4960000000000004,
+            "carbohydrates": 20.426000000000002,
+            "fat": 15.55,
+            "fiber": 4.31,
+            "sodium": 791.16
+        },
+        "nutrient_ranges": {
+            "calories": {
+                "minimum": 223.5,
+                "maximum": 223.5
+            },
+            "protein": {
+                "minimum": 3.4960000000000004,
+                "maximum": 3.4960000000000004
+            },
+            "carbohydrates": {
+                "minimum": 20.426000000000002,
+                "maximum": 20.426000000000002
+            },
+            "fat": {
+                "minimum": 15.55,
+                "maximum": 15.55
+            },
+            "fiber": {
+                "minimum": 4.31,
+                "maximum": 4.31
+            },
+            "sodium": {
+                "minimum": 791.16,
+                "maximum": 791.16
+            }
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 223.5,
+                "maximum": 223.5
+            },
+            "protein": {
+                "minimum": 3.4960000000000004,
+                "maximum": 3.4960000000000004
+            },
+            "carbohydrates": {
+                "minimum": 20.426000000000002,
+                "maximum": 20.426000000000002
+            },
+            "fat": {
+                "minimum": 15.55,
+                "maximum": 15.55
+            },
+            "fiber": {
+                "minimum": 4.31,
+                "maximum": 4.31
+            },
+            "sodium": {
+                "minimum": 791.16,
+                "maximum": 791.16
+            }
+        },
+        "servings": 2,
+        "per_serving": {
+            "calories": {
+                "minimum": 111.75,
+                "maximum": 111.75
+            },
+            "protein": {
+                "minimum": 1.7480000000000002,
+                "maximum": 1.7480000000000002
+            },
+            "carbohydrates": {
+                "minimum": 10.213000000000001,
+                "maximum": 10.213000000000001
+            },
+            "fat": {
+                "minimum": 7.775,
+                "maximum": 7.775
+            },
+            "fiber": {
+                "minimum": 2.155,
+                "maximum": 2.155
+            },
+            "sodium": {
+                "minimum": 395.58,
+                "maximum": 395.58
+            }
+        },
+        "unresolved": [],
+        "assumptions": [
+            "Assumes raw garlic",
+            "Assumes raw onion",
+            "Assumes raw red tomato",
+            "Assumes table salt"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "200 g tomato",
+                "ingredient": "tomato",
+                "fdc_id": 170457,
+                "usda_description": "Tomatoes, red, ripe, raw, year round average",
+                "grams": 200.0,
+                "grams_min": 200.0,
+                "grams_max": 200.0,
+                "assumptions": [
+                    "Assumes raw red tomato"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                },
+                "nutrients_min": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                },
+                "nutrients_max": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                }
+            },
+            {
+                "raw_ingredient": "100 g onion",
+                "ingredient": "onion",
+                "fdc_id": 170000,
+                "usda_description": "Onions, raw",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [
+                    "Assumes raw onion"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 40.0,
+                    "protein": 1.1,
+                    "carbohydrates": 9.34,
+                    "fat": 0.1,
+                    "fiber": 1.7,
+                    "sodium": 4.0
+                },
+                "nutrients_min": {
+                    "calories": 40.0,
+                    "protein": 1.1,
+                    "carbohydrates": 9.34,
+                    "fat": 0.1,
+                    "fiber": 1.7,
+                    "sodium": 4.0
+                },
+                "nutrients_max": {
+                    "calories": 40.0,
+                    "protein": 1.1,
+                    "carbohydrates": 9.34,
+                    "fat": 0.1,
+                    "fiber": 1.7,
+                    "sodium": 4.0
+                }
+            },
+            {
+                "raw_ingredient": "10 g garlic",
+                "ingredient": "garlic",
+                "fdc_id": 169230,
+                "usda_description": "Garlic, raw",
+                "grams": 10.0,
+                "grams_min": 10.0,
+                "grams_max": 10.0,
+                "assumptions": [
+                    "Assumes raw garlic"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 14.9,
+                    "protein": 0.636,
+                    "carbohydrates": 3.306,
+                    "fat": 0.05,
+                    "fiber": 0.21,
+                    "sodium": 1.7
+                },
+                "nutrients_min": {
+                    "calories": 14.9,
+                    "protein": 0.636,
+                    "carbohydrates": 3.306,
+                    "fat": 0.05,
+                    "fiber": 0.21,
+                    "sodium": 1.7
+                },
+                "nutrients_max": {
+                    "calories": 14.9,
+                    "protein": 0.636,
+                    "carbohydrates": 3.306,
+                    "fat": 0.05,
+                    "fiber": 0.21,
+                    "sodium": 1.7
+                }
+            },
+            {
+                "raw_ingredient": "15 g olive oil",
+                "ingredient": "olive oil",
+                "fdc_id": 171413,
+                "usda_description": "Oil, olive, salad or cooking",
+                "grams": 15.0,
+                "grams_min": 15.0,
+                "grams_max": 15.0,
+                "assumptions": [],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 132.6,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 15.0,
+                    "fiber": 0.0,
+                    "sodium": 0.3
+                },
+                "nutrients_min": {
+                    "calories": 132.6,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 15.0,
+                    "fiber": 0.0,
+                    "sodium": 0.3
+                },
+                "nutrients_max": {
+                    "calories": 132.6,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 15.0,
+                    "fiber": 0.0,
+                    "sodium": 0.3
+                }
+            },
+            {
+                "raw_ingredient": "2 g salt",
+                "ingredient": "salt",
+                "fdc_id": 173468,
+                "usda_description": "Salt, table",
+                "grams": 2.0,
+                "grams_min": 2.0,
+                "grams_max": 2.0,
+                "assumptions": [
+                    "Assumes table salt"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 775.16
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 775.16
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 775.16
+                }
+            }
+        ],
+        "title": "Tomato and Onion Mixture"
+    },
+    {
+        "status": "complete_estimate",
+        "total_ingredients": 5,
+        "resolved_ingredients": 5,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 0,
+        "ingredient_coverage": 1.0,
+        "nutrient_coverage": {
+            "calories": 1.0,
+            "protein": 1.0,
+            "carbohydrates": 1.0,
+            "fat": 1.0,
+            "fiber": 1.0,
+            "sodium": 1.0
+        },
+        "totals": {
+            "calories": 648.59,
+            "protein": 49.577400000000004,
+            "carbohydrates": 38.7904,
+            "fat": 32.660000000000004,
+            "fiber": 6.138999999999999,
+            "sodium": 170.07
+        },
+        "nutrient_ranges": {
+            "calories": {
+                "minimum": 648.59,
+                "maximum": 648.59
+            },
+            "protein": {
+                "minimum": 49.577400000000004,
+                "maximum": 49.577400000000004
+            },
+            "carbohydrates": {
+                "minimum": 38.7904,
+                "maximum": 38.7904
+            },
+            "fat": {
+                "minimum": 32.660000000000004,
+                "maximum": 32.660000000000004
+            },
+            "fiber": {
+                "minimum": 6.138999999999999,
+                "maximum": 6.138999999999999
+            },
+            "sodium": {
+                "minimum": 170.07,
+                "maximum": 170.07
+            }
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 648.59,
+                "maximum": 648.59
+            },
+            "protein": {
+                "minimum": 49.577400000000004,
+                "maximum": 49.577400000000004
+            },
+            "carbohydrates": {
+                "minimum": 38.7904,
+                "maximum": 38.7904
+            },
+            "fat": {
+                "minimum": 32.660000000000004,
+                "maximum": 32.660000000000004
+            },
+            "fiber": {
+                "minimum": 6.138999999999999,
+                "maximum": 6.138999999999999
+            },
+            "sodium": {
+                "minimum": 170.07,
+                "maximum": 170.07
+            }
+        },
+        "servings": 2,
+        "per_serving": {
+            "calories": {
+                "minimum": 324.295,
+                "maximum": 324.295
+            },
+            "protein": {
+                "minimum": 24.788700000000002,
+                "maximum": 24.788700000000002
+            },
+            "carbohydrates": {
+                "minimum": 19.3952,
+                "maximum": 19.3952
+            },
+            "fat": {
+                "minimum": 16.330000000000002,
+                "maximum": 16.330000000000002
+            },
+            "fiber": {
+                "minimum": 3.0694999999999997,
+                "maximum": 3.0694999999999997
+            },
+            "sodium": {
+                "minimum": 85.035,
+                "maximum": 85.035
+            }
+        },
+        "unresolved": [],
+        "assumptions": [
+            "Assumes raw boneless skinless breast meat",
+            "Assumes raw garlic"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "200 g chicken breast",
+                "ingredient": "chicken breast",
+                "fdc_id": 171077,
+                "usda_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+                "grams": 200.0,
+                "grams_min": 200.0,
+                "grams_max": 200.0,
+                "assumptions": [
+                    "Assumes raw boneless skinless breast meat"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 240.0,
+                    "protein": 45.0,
+                    "carbohydrates": 0.0,
+                    "fat": 5.24,
+                    "fiber": 0.0,
+                    "sodium": 90.0
+                },
+                "nutrients_min": {
+                    "calories": 240.0,
+                    "protein": 45.0,
+                    "carbohydrates": 0.0,
+                    "fat": 5.24,
+                    "fiber": 0.0,
+                    "sodium": 90.0
+                },
+                "nutrients_max": {
+                    "calories": 240.0,
+                    "protein": 45.0,
+                    "carbohydrates": 0.0,
+                    "fat": 5.24,
+                    "fiber": 0.0,
+                    "sodium": 90.0
+                }
+            },
+            {
+                "raw_ingredient": "150 g potato",
+                "ingredient": "potato",
+                "fdc_id": 170026,
+                "usda_description": "Potatoes, flesh and skin, raw",
+                "grams": 150.0,
+                "grams_min": 150.0,
+                "grams_max": 150.0,
+                "assumptions": [],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 115.5,
+                    "protein": 3.075,
+                    "carbohydrates": 26.234999999999996,
+                    "fat": 0.135,
+                    "fiber": 3.15,
+                    "sodium": 9.0
+                },
+                "nutrients_min": {
+                    "calories": 115.5,
+                    "protein": 3.075,
+                    "carbohydrates": 26.234999999999996,
+                    "fat": 0.135,
+                    "fiber": 3.15,
+                    "sodium": 9.0
+                },
+                "nutrients_max": {
+                    "calories": 115.5,
+                    "protein": 3.075,
+                    "carbohydrates": 26.234999999999996,
+                    "fat": 0.135,
+                    "fiber": 3.15,
+                    "sodium": 9.0
+                }
+            },
+            {
+                "raw_ingredient": "100 g carrot",
+                "ingredient": "carrot",
+                "fdc_id": 170393,
+                "usda_description": "Carrots, raw",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 41.0,
+                    "protein": 0.93,
+                    "carbohydrates": 9.58,
+                    "fat": 0.24,
+                    "fiber": 2.8,
+                    "sodium": 69.0
+                },
+                "nutrients_min": {
+                    "calories": 41.0,
+                    "protein": 0.93,
+                    "carbohydrates": 9.58,
+                    "fat": 0.24,
+                    "fiber": 2.8,
+                    "sodium": 69.0
+                },
+                "nutrients_max": {
+                    "calories": 41.0,
+                    "protein": 0.93,
+                    "carbohydrates": 9.58,
+                    "fat": 0.24,
+                    "fiber": 2.8,
+                    "sodium": 69.0
+                }
+            },
+            {
+                "raw_ingredient": "2 tablespoons olive oil",
+                "ingredient": "olive oil",
+                "fdc_id": 171413,
+                "usda_description": "Oil, olive, salad or cooking",
+                "grams": 27.0,
+                "grams_min": 27.0,
+                "grams_max": 27.0,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 238.68,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 27.0,
+                    "fiber": 0.0,
+                    "sodium": 0.54
+                },
+                "nutrients_min": {
+                    "calories": 238.68,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 27.0,
+                    "fiber": 0.0,
+                    "sodium": 0.54
+                },
+                "nutrients_max": {
+                    "calories": 238.68,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 27.0,
+                    "fiber": 0.0,
+                    "sodium": 0.54
+                }
+            },
+            {
+                "raw_ingredient": "3 cloves garlic",
+                "ingredient": "garlic",
+                "fdc_id": 169230,
+                "usda_description": "Garlic, raw",
+                "grams": 9.0,
+                "grams_min": 9.0,
+                "grams_max": 9.0,
+                "assumptions": [
+                    "Assumes raw garlic"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 13.41,
+                    "protein": 0.5724,
+                    "carbohydrates": 2.9754,
+                    "fat": 0.045,
+                    "fiber": 0.18900000000000003,
+                    "sodium": 1.53
+                },
+                "nutrients_min": {
+                    "calories": 13.41,
+                    "protein": 0.5724,
+                    "carbohydrates": 2.9754,
+                    "fat": 0.045,
+                    "fiber": 0.18900000000000003,
+                    "sodium": 1.53
+                },
+                "nutrients_max": {
+                    "calories": 13.41,
+                    "protein": 0.5724,
+                    "carbohydrates": 2.9754,
+                    "fat": 0.045,
+                    "fiber": 0.18900000000000003,
+                    "sodium": 1.53
+                }
+            }
+        ],
+        "title": "Chicken and Vegetables"
+    },
+    {
+        "status": "complete_estimate",
+        "total_ingredients": 5,
+        "resolved_ingredients": 5,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 0,
+        "ingredient_coverage": 1.0,
+        "nutrient_coverage": {
+            "calories": 1.0,
+            "protein": 1.0,
+            "carbohydrates": 1.0,
+            "fat": 1.0,
+            "fiber": 1.0,
+            "sodium": 1.0
+        },
+        "totals": {
+            "calories": 945.404,
+            "protein": 33.2792,
+            "carbohydrates": 132.82302,
+            "fat": 30.18262,
+            "fiber": 3.375,
+            "sodium": 251.23200000000003
+        },
+        "nutrient_ranges": {
+            "calories": {
+                "minimum": 945.404,
+                "maximum": 945.404
+            },
+            "protein": {
+                "minimum": 33.2792,
+                "maximum": 33.2792
+            },
+            "carbohydrates": {
+                "minimum": 132.82302,
+                "maximum": 132.82302
+            },
+            "fat": {
+                "minimum": 30.18262,
+                "maximum": 30.18262
+            },
+            "fiber": {
+                "minimum": 3.375,
+                "maximum": 3.375
+            },
+            "sodium": {
+                "minimum": 251.23200000000003,
+                "maximum": 251.23200000000003
+            }
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 945.404,
+                "maximum": 945.404
+            },
+            "protein": {
+                "minimum": 33.2792,
+                "maximum": 33.2792
+            },
+            "carbohydrates": {
+                "minimum": 132.82302,
+                "maximum": 132.82302
+            },
+            "fat": {
+                "minimum": 30.18262,
+                "maximum": 30.18262
+            },
+            "fiber": {
+                "minimum": 3.375,
+                "maximum": 3.375
+            },
+            "sodium": {
+                "minimum": 251.23200000000003,
+                "maximum": 251.23200000000003
+            }
+        },
+        "servings": 4,
+        "per_serving": {
+            "calories": {
+                "minimum": 236.351,
+                "maximum": 236.351
+            },
+            "protein": {
+                "minimum": 8.3198,
+                "maximum": 8.3198
+            },
+            "carbohydrates": {
+                "minimum": 33.205755,
+                "maximum": 33.205755
+            },
+            "fat": {
+                "minimum": 7.545655,
+                "maximum": 7.545655
+            },
+            "fiber": {
+                "minimum": 0.84375,
+                "maximum": 0.84375
+            },
+            "sodium": {
+                "minimum": 62.80800000000001,
+                "maximum": 62.80800000000001
+            }
+        },
+        "unresolved": [],
+        "assumptions": [
+            "Assumes enriched bleached wheat flour",
+            "Assumes raw whole chicken egg",
+            "Assumes whole milk",
+            "Uses 240 ml cup, 15 ml tbsp and 5 ml tsp convention"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "1 cup all-purpose flour",
+                "ingredient": "all-purpose flour",
+                "fdc_id": 168894,
+                "usda_description": "Wheat flour, white, all-purpose, enriched, bleached",
+                "grams": 125.0,
+                "grams_min": 125.0,
+                "grams_max": 125.0,
+                "assumptions": [
+                    "Assumes enriched bleached wheat flour"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 455.0,
+                    "protein": 12.9125,
+                    "carbohydrates": 95.3875,
+                    "fat": 1.225,
+                    "fiber": 3.375,
+                    "sodium": 2.5
+                },
+                "nutrients_min": {
+                    "calories": 455.0,
+                    "protein": 12.9125,
+                    "carbohydrates": 95.3875,
+                    "fat": 1.225,
+                    "fiber": 3.375,
+                    "sodium": 2.5
+                },
+                "nutrients_max": {
+                    "calories": 455.0,
+                    "protein": 12.9125,
+                    "carbohydrates": 95.3875,
+                    "fat": 1.225,
+                    "fiber": 3.375,
+                    "sodium": 2.5
+                }
+            },
+            {
+                "raw_ingredient": "1 cup milk",
+                "ingredient": "milk",
+                "fdc_id": 171265,
+                "usda_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+                "grams": 244.0,
+                "grams_min": 244.0,
+                "grams_max": 244.0,
+                "assumptions": [
+                    "Assumes whole milk"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 148.84,
+                    "protein": 7.686,
+                    "carbohydrates": 11.712,
+                    "fat": 7.93,
+                    "fiber": 0.0,
+                    "sodium": 104.92
+                },
+                "nutrients_min": {
+                    "calories": 148.84,
+                    "protein": 7.686,
+                    "carbohydrates": 11.712,
+                    "fat": 7.93,
+                    "fiber": 0.0,
+                    "sodium": 104.92
+                },
+                "nutrients_max": {
+                    "calories": 148.84,
+                    "protein": 7.686,
+                    "carbohydrates": 11.712,
+                    "fat": 7.93,
+                    "fiber": 0.0,
+                    "sodium": 104.92
+                }
+            },
+            {
+                "raw_ingredient": "2 large eggs",
+                "ingredient": "eggs",
+                "fdc_id": 171287,
+                "usda_description": "Egg, whole, raw, fresh",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [
+                    "Assumes raw whole chicken egg"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_min": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_max": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                }
+            },
+            {
+                "raw_ingredient": "2 tablespoons sugar",
+                "ingredient": "sugar",
+                "fdc_id": 169655,
+                "usda_description": "Sugars, granulated",
+                "grams": 25.0,
+                "grams_min": 25.0,
+                "grams_max": 25.0,
+                "assumptions": [
+                    "Uses 240 ml cup, 15 ml tbsp and 5 ml tsp convention"
+                ],
+                "conversion_source": "USDA-derived volume conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 96.75,
+                    "protein": 0.0,
+                    "carbohydrates": 24.995,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 0.25
+                },
+                "nutrients_min": {
+                    "calories": 96.75,
+                    "protein": 0.0,
+                    "carbohydrates": 24.995,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 0.25
+                },
+                "nutrients_max": {
+                    "calories": 96.75,
+                    "protein": 0.0,
+                    "carbohydrates": 24.995,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 0.25
+                }
+            },
+            {
+                "raw_ingredient": "1 tablespoon unsalted butter",
+                "ingredient": "unsalted butter",
+                "fdc_id": 173430,
+                "usda_description": "Butter, without salt",
+                "grams": 14.2,
+                "grams_min": 14.2,
+                "grams_max": 14.2,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 101.814,
+                    "protein": 0.12069999999999999,
+                    "carbohydrates": 0.00852,
+                    "fat": 11.517619999999999,
+                    "fiber": 0.0,
+                    "sodium": 1.5619999999999998
+                },
+                "nutrients_min": {
+                    "calories": 101.814,
+                    "protein": 0.12069999999999999,
+                    "carbohydrates": 0.00852,
+                    "fat": 11.517619999999999,
+                    "fiber": 0.0,
+                    "sodium": 1.5619999999999998
+                },
+                "nutrients_max": {
+                    "calories": 101.814,
+                    "protein": 0.12069999999999999,
+                    "carbohydrates": 0.00852,
+                    "fat": 11.517619999999999,
+                    "fiber": 0.0,
+                    "sodium": 1.5619999999999998
+                }
+            }
+        ],
+        "title": "Basic Pancake Mixture"
+    },
+    {
+        "status": "complete_range_estimate",
+        "total_ingredients": 3,
+        "resolved_ingredients": 1,
+        "range_ingredients": 2,
+        "unresolved_ingredients": 0,
+        "ingredient_coverage": 1.0,
+        "nutrient_coverage": {
+            "calories": 1.0,
+            "protein": 1.0,
+            "carbohydrates": 1.0,
+            "fat": 1.0,
+            "fiber": 1.0,
+            "sodium": 1.0
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": {
+                "minimum": 376.68,
+                "maximum": 556.02
+            },
+            "protein": {
+                "minimum": 23.38,
+                "maximum": 34.63
+            },
+            "carbohydrates": {
+                "minimum": 3.89,
+                "maximum": 3.89
+            },
+            "fat": {
+                "minimum": 29.82,
+                "maximum": 44.63
+            },
+            "fiber": {
+                "minimum": 1.2,
+                "maximum": 1.2
+            },
+            "sodium": {
+                "minimum": 50.54,
+                "maximum": 73.31
+            }
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 376.68,
+                "maximum": 556.02
+            },
+            "protein": {
+                "minimum": 23.38,
+                "maximum": 34.63
+            },
+            "carbohydrates": {
+                "minimum": 3.89,
+                "maximum": 3.89
+            },
+            "fat": {
+                "minimum": 29.82,
+                "maximum": 44.63
+            },
+            "fiber": {
+                "minimum": 1.2,
+                "maximum": 1.2
+            },
+            "sodium": {
+                "minimum": 50.54,
+                "maximum": 73.31
+            }
+        },
+        "servings": 2,
+        "per_serving": {
+            "calories": {
+                "minimum": 188.34,
+                "maximum": 278.01
+            },
+            "protein": {
+                "minimum": 11.69,
+                "maximum": 17.315
+            },
+            "carbohydrates": {
+                "minimum": 1.945,
+                "maximum": 1.945
+            },
+            "fat": {
+                "minimum": 14.91,
+                "maximum": 22.315
+            },
+            "fiber": {
+                "minimum": 0.6,
+                "maximum": 0.6
+            },
+            "sodium": {
+                "minimum": 25.27,
+                "maximum": 36.655
+            }
+        },
+        "unresolved": [],
+        "assumptions": [
+            "Assumes raw boneless skinless breast meat",
+            "Assumes raw red tomato"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "100-150 g chicken breast",
+                "ingredient": "chicken breast",
+                "fdc_id": 171077,
+                "usda_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+                "grams": null,
+                "grams_min": 100.0,
+                "grams_max": 150.0,
+                "assumptions": [
+                    "Assumes raw boneless skinless breast meat"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved_range",
+                "reason": null,
+                "nutrients": {
+                    "calories": null,
+                    "protein": null,
+                    "carbohydrates": null,
+                    "fat": null,
+                    "fiber": null,
+                    "sodium": null
+                },
+                "nutrients_min": {
+                    "calories": 120.0,
+                    "protein": 22.5,
+                    "carbohydrates": 0.0,
+                    "fat": 2.62,
+                    "fiber": 0.0,
+                    "sodium": 45.0
+                },
+                "nutrients_max": {
+                    "calories": 180.0,
+                    "protein": 33.75,
+                    "carbohydrates": 0.0,
+                    "fat": 3.93,
+                    "fiber": 0.0,
+                    "sodium": 67.5
+                }
+            },
+            {
+                "raw_ingredient": "2-3 tablespoons olive oil",
+                "ingredient": "olive oil",
+                "fdc_id": 171413,
+                "usda_description": "Oil, olive, salad or cooking",
+                "grams": null,
+                "grams_min": 27.0,
+                "grams_max": 40.5,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved_range",
+                "reason": null,
+                "nutrients": {
+                    "calories": null,
+                    "protein": null,
+                    "carbohydrates": null,
+                    "fat": null,
+                    "fiber": null,
+                    "sodium": null
+                },
+                "nutrients_min": {
+                    "calories": 238.68,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 27.0,
+                    "fiber": 0.0,
+                    "sodium": 0.54
+                },
+                "nutrients_max": {
+                    "calories": 358.02,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 40.5,
+                    "fiber": 0.0,
+                    "sodium": 0.81
+                }
+            },
+            {
+                "raw_ingredient": "100 g tomato",
+                "ingredient": "tomato",
+                "fdc_id": 170457,
+                "usda_description": "Tomatoes, red, ripe, raw, year round average",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [
+                    "Assumes raw red tomato"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 18.0,
+                    "protein": 0.88,
+                    "carbohydrates": 3.89,
+                    "fat": 0.2,
+                    "fiber": 1.2,
+                    "sodium": 5.0
+                },
+                "nutrients_min": {
+                    "calories": 18.0,
+                    "protein": 0.88,
+                    "carbohydrates": 3.89,
+                    "fat": 0.2,
+                    "fiber": 1.2,
+                    "sodium": 5.0
+                },
+                "nutrients_max": {
+                    "calories": 18.0,
+                    "protein": 0.88,
+                    "carbohydrates": 3.89,
+                    "fat": 0.2,
+                    "fiber": 1.2,
+                    "sodium": 5.0
+                }
+            }
+        ],
+        "title": "Recipe with Quantity Ranges"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 4,
+        "resolved_ingredients": 2,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 2,
+        "ingredient_coverage": 0.5,
+        "nutrient_coverage": {
+            "calories": 0.5,
+            "protein": 0.5,
+            "carbohydrates": 0.5,
+            "fat": 0.5,
+            "fiber": 0.5,
+            "sodium": 0.5
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 155.34,
+                "maximum": 155.34
+            },
+            "protein": {
+                "minimum": 1.76,
+                "maximum": 1.76
+            },
+            "carbohydrates": {
+                "minimum": 7.78,
+                "maximum": 7.78
+            },
+            "fat": {
+                "minimum": 13.9,
+                "maximum": 13.9
+            },
+            "fiber": {
+                "minimum": 2.4,
+                "maximum": 2.4
+            },
+            "sodium": {
+                "minimum": 10.27,
+                "maximum": 10.27
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "salt to taste",
+                "reason": "Quantity depends on preference"
+            },
+            {
+                "ingredient": "1 cup unknown ingredient",
+                "reason": "No controlled USDA mapping"
+            }
+        ],
+        "assumptions": [
+            "Assumes raw red tomato"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "200 g tomato",
+                "ingredient": "tomato",
+                "fdc_id": 170457,
+                "usda_description": "Tomatoes, red, ripe, raw, year round average",
+                "grams": 200.0,
+                "grams_min": 200.0,
+                "grams_max": 200.0,
+                "assumptions": [
+                    "Assumes raw red tomato"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                },
+                "nutrients_min": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                },
+                "nutrients_max": {
+                    "calories": 36.0,
+                    "protein": 1.76,
+                    "carbohydrates": 7.78,
+                    "fat": 0.4,
+                    "fiber": 2.4,
+                    "sodium": 10.0
+                }
+            },
+            {
+                "raw_ingredient": "1 tablespoon olive oil",
+                "ingredient": "olive oil",
+                "fdc_id": 171413,
+                "usda_description": "Oil, olive, salad or cooking",
+                "grams": 13.5,
+                "grams_min": 13.5,
+                "grams_max": 13.5,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 119.34,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 13.5,
+                    "fiber": 0.0,
+                    "sodium": 0.27
+                },
+                "nutrients_min": {
+                    "calories": 119.34,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 13.5,
+                    "fiber": 0.0,
+                    "sodium": 0.27
+                },
+                "nutrients_max": {
+                    "calories": 119.34,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 13.5,
+                    "fiber": 0.0,
+                    "sodium": 0.27
+                }
+            },
+            {
+                "raw_ingredient": "salt to taste",
+                "ingredient": "salt",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "Quantity depends on preference",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 cup unknown ingredient",
+                "ingredient": "unknown ingredient",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            }
+        ],
+        "title": "Recipe with Missing Information"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 5,
+        "resolved_ingredients": 1,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 4,
+        "ingredient_coverage": 0.2,
+        "nutrient_coverage": {
+            "calories": 0.2,
+            "protein": 0.2,
+            "carbohydrates": 0.2,
+            "fat": 0.2,
+            "fiber": 0.2,
+            "sodium": 0.2
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 203.628,
+                "maximum": 203.628
+            },
+            "protein": {
+                "minimum": 0.24139999999999998,
+                "maximum": 0.24139999999999998
+            },
+            "carbohydrates": {
+                "minimum": 0.01704,
+                "maximum": 0.01704
+            },
+            "fat": {
+                "minimum": 23.035239999999998,
+                "maximum": 23.035239999999998
+            },
+            "fiber": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "sodium": {
+                "minimum": 182.612,
+                "maximum": 182.612
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "4 skinless, boneless chicken breast halves",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "2 (10.75 ounce) cans condensed cream of chicken soup",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation"
+            },
+            {
+                "ingredient": "1 onion, finely diced",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "2 (10 ounce) packages refrigerated biscuit dough, torn into pieces",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation"
+            }
+        ],
+        "assumptions": [
+            "Assumes salted butter"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "4 skinless, boneless chicken breast halves",
+                "ingredient": "skinless, boneless chicken breast halves",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "2 tablespoons butter",
+                "ingredient": "butter",
+                "fdc_id": 173410,
+                "usda_description": "Butter, salted",
+                "grams": 28.4,
+                "grams_min": 28.4,
+                "grams_max": 28.4,
+                "assumptions": [
+                    "Assumes salted butter"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 203.628,
+                    "protein": 0.24139999999999998,
+                    "carbohydrates": 0.01704,
+                    "fat": 23.035239999999998,
+                    "fiber": 0.0,
+                    "sodium": 182.612
+                },
+                "nutrients_min": {
+                    "calories": 203.628,
+                    "protein": 0.24139999999999998,
+                    "carbohydrates": 0.01704,
+                    "fat": 23.035239999999998,
+                    "fiber": 0.0,
+                    "sodium": 182.612
+                },
+                "nutrients_max": {
+                    "calories": 203.628,
+                    "protein": 0.24139999999999998,
+                    "carbohydrates": 0.01704,
+                    "fat": 23.035239999999998,
+                    "fiber": 0.0,
+                    "sodium": 182.612
+                }
+            },
+            {
+                "raw_ingredient": "2 (10.75 ounce) cans condensed cream of chicken soup",
+                "ingredient": "2 (10.75 ounce) cans condensed cream of chicken soup",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 onion, finely diced",
+                "ingredient": "onion, finely",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "2 (10 ounce) packages refrigerated biscuit dough, torn into pieces",
+                "ingredient": "2 (10 ounce) packages refrigerated biscuit dough, torn into pieces",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            }
+        ],
+        "recipe_id": 1,
+        "title": "Slow Cooker Chicken and Dumplings"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 4,
+        "resolved_ingredients": 1,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 3,
+        "ingredient_coverage": 0.25,
+        "nutrient_coverage": {
+            "calories": 0.25,
+            "protein": 0.25,
+            "carbohydrates": 0.25,
+            "fat": 0.25,
+            "fiber": 0.25,
+            "sodium": 0.25
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "protein": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "carbohydrates": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "fat": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "fiber": {
+                "minimum": 0.0,
+                "maximum": 0.0
+            },
+            "sodium": {
+                "minimum": 5.925,
+                "maximum": 5.925
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "2 (10.75 ounce) cans condensed cream of mushroom soup",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation"
+            },
+            {
+                "ingredient": "1 (1 ounce) package dry onion soup mix",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation"
+            },
+            {
+                "ingredient": "5 1/2 pounds pot roast",
+                "reason": "No controlled USDA mapping"
+            }
+        ],
+        "assumptions": [
+            "Uses generic bottled water composition"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "2 (10.75 ounce) cans condensed cream of mushroom soup",
+                "ingredient": "2 (10.75 ounce) cans condensed cream of mushroom soup",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 (1 ounce) package dry onion soup mix",
+                "ingredient": "1 (1 ounce) package dry onion soup mix",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "Parenthetical or alternative quantity requires additional interpretation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 1/4 cups water",
+                "ingredient": "water",
+                "fdc_id": 174158,
+                "usda_description": "Water, bottled, generic",
+                "grams": 296.25,
+                "grams_min": 296.25,
+                "grams_max": 296.25,
+                "assumptions": [
+                    "Uses generic bottled water composition"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 5.925
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 5.925
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 5.925
+                }
+            },
+            {
+                "raw_ingredient": "5 1/2 pounds pot roast",
+                "ingredient": "pot roast",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": 2494.7580350000003,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            }
+        ],
+        "recipe_id": 2,
+        "title": "Awesome Slow Cooker Pot Roast"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 10,
+        "resolved_ingredients": 5,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 5,
+        "ingredient_coverage": 0.5,
+        "nutrient_coverage": {
+            "calories": 0.5,
+            "protein": 0.5,
+            "carbohydrates": 0.5,
+            "fat": 0.5,
+            "fiber": 0.5,
+            "sodium": 0.5
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 257.58074999999997,
+                "maximum": 257.58074999999997
+            },
+            "protein": {
+                "minimum": 18.4246525,
+                "maximum": 18.4246525
+            },
+            "carbohydrates": {
+                "minimum": 10.1940025,
+                "maximum": 10.1940025
+            },
+            "fat": {
+                "minimum": 15.495325,
+                "maximum": 15.495325
+            },
+            "fiber": {
+                "minimum": 0.20892499999999997,
+                "maximum": 0.20892499999999997
+            },
+            "sodium": {
+                "minimum": 3709.1465,
+                "maximum": 3709.1465
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "1/2 cup packed brown sugar",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "1/2 cup ketchup",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "1 1/2 pounds lean ground beef",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "1 small onion, chopped",
+                "reason": "No portion matches preparation"
+            },
+            {
+                "ingredient": "3/4 cup finely crushed saltine cracker crumbs",
+                "reason": "No controlled USDA mapping"
+            }
+        ],
+        "assumptions": [
+            "Assumes raw onion",
+            "Assumes raw whole chicken egg",
+            "Assumes table salt",
+            "Assumes whole milk",
+            "Unspecified count assumes large portion"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "1/2 cup packed brown sugar",
+                "ingredient": "packed brown sugar",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1/2 cup ketchup",
+                "ingredient": "ketchup",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 1/2 pounds lean ground beef",
+                "ingredient": "lean ground beef",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": 680.388555,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "3/4 cup milk",
+                "ingredient": "milk",
+                "fdc_id": 171265,
+                "usda_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+                "grams": 183.0,
+                "grams_min": 183.0,
+                "grams_max": 183.0,
+                "assumptions": [
+                    "Assumes whole milk"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 111.63,
+                    "protein": 5.764499999999999,
+                    "carbohydrates": 8.783999999999999,
+                    "fat": 5.9475,
+                    "fiber": 0.0,
+                    "sodium": 78.69
+                },
+                "nutrients_min": {
+                    "calories": 111.63,
+                    "protein": 5.764499999999999,
+                    "carbohydrates": 8.783999999999999,
+                    "fat": 5.9475,
+                    "fiber": 0.0,
+                    "sodium": 78.69
+                },
+                "nutrients_max": {
+                    "calories": 111.63,
+                    "protein": 5.764499999999999,
+                    "carbohydrates": 8.783999999999999,
+                    "fat": 5.9475,
+                    "fiber": 0.0,
+                    "sodium": 78.69
+                }
+            },
+            {
+                "raw_ingredient": "2 eggs",
+                "ingredient": "eggs",
+                "fdc_id": 171287,
+                "usda_description": "Egg, whole, raw, fresh",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [
+                    "Assumes raw whole chicken egg",
+                    "Unspecified count assumes large portion"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_min": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_max": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                }
+            },
+            {
+                "raw_ingredient": "1 1/2 teaspoons salt",
+                "ingredient": "salt",
+                "fdc_id": 173468,
+                "usda_description": "Salt, table",
+                "grams": 9.0,
+                "grams_min": 9.0,
+                "grams_max": 9.0,
+                "assumptions": [
+                    "Assumes table salt"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 3488.22
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 3488.22
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 3488.22
+                }
+            },
+            {
+                "raw_ingredient": "1/4 teaspoon ground black pepper",
+                "ingredient": "ground black pepper",
+                "fdc_id": 170931,
+                "usda_description": "Spices, pepper, black",
+                "grams": 0.575,
+                "grams_min": 0.575,
+                "grams_max": 0.575,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 1.44325,
+                    "protein": 0.0597425,
+                    "carbohydrates": 0.3677125,
+                    "fat": 0.018744999999999998,
+                    "fiber": 0.145475,
+                    "sodium": 0.115
+                },
+                "nutrients_min": {
+                    "calories": 1.44325,
+                    "protein": 0.0597425,
+                    "carbohydrates": 0.3677125,
+                    "fat": 0.018744999999999998,
+                    "fiber": 0.145475,
+                    "sodium": 0.115
+                },
+                "nutrients_max": {
+                    "calories": 1.44325,
+                    "protein": 0.0597425,
+                    "carbohydrates": 0.3677125,
+                    "fat": 0.018744999999999998,
+                    "fiber": 0.145475,
+                    "sodium": 0.115
+                }
+            },
+            {
+                "raw_ingredient": "1 small onion, chopped",
+                "ingredient": "onion",
+                "fdc_id": 170000,
+                "usda_description": "Onions, raw",
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [
+                    "Assumes raw onion"
+                ],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No portion matches preparation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1/4 teaspoon ground ginger",
+                "ingredient": "ground ginger",
+                "fdc_id": 170926,
+                "usda_description": "Spices, ginger, ground",
+                "grams": 0.45,
+                "grams_min": 0.45,
+                "grams_max": 0.45,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 1.5075,
+                    "protein": 0.04041,
+                    "carbohydrates": 0.3222900000000001,
+                    "fat": 0.01908,
+                    "fiber": 0.06344999999999999,
+                    "sodium": 0.1215
+                },
+                "nutrients_min": {
+                    "calories": 1.5075,
+                    "protein": 0.04041,
+                    "carbohydrates": 0.3222900000000001,
+                    "fat": 0.01908,
+                    "fiber": 0.06344999999999999,
+                    "sodium": 0.1215
+                },
+                "nutrients_max": {
+                    "calories": 1.5075,
+                    "protein": 0.04041,
+                    "carbohydrates": 0.3222900000000001,
+                    "fat": 0.01908,
+                    "fiber": 0.06344999999999999,
+                    "sodium": 0.1215
+                }
+            },
+            {
+                "raw_ingredient": "3/4 cup finely crushed saltine cracker crumbs",
+                "ingredient": "finely saltine cracker crumbs",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            }
+        ],
+        "recipe_id": 3,
+        "title": "Brown Sugar Meatloaf"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 11,
+        "resolved_ingredients": 8,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 3,
+        "ingredient_coverage": 0.7272727272727273,
+        "nutrient_coverage": {
+            "calories": 0.7272727272727273,
+            "protein": 0.7272727272727273,
+            "carbohydrates": 0.7272727272727273,
+            "fat": 0.7272727272727273,
+            "fiber": 0.7272727272727273,
+            "sodium": 0.7272727272727273
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 4698.962,
+                "maximum": 4698.962
+            },
+            "protein": {
+                "minimum": 71.05114,
+                "maximum": 71.05114
+            },
+            "carbohydrates": {
+                "minimum": 504.08200000000005,
+                "maximum": 504.08200000000005
+            },
+            "fat": {
+                "minimum": 273.60544000000004,
+                "maximum": 273.60544000000004
+            },
+            "fiber": {
+                "minimum": 17.964000000000002,
+                "maximum": 17.964000000000002
+            },
+            "sodium": {
+                "minimum": 4035.5060000000003,
+                "maximum": 4035.5060000000003
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "1 cup packed brown sugar",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "2 teaspoons hot water",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "2 cups semisweet chocolate chips",
+                "reason": "No controlled USDA mapping"
+            }
+        ],
+        "assumptions": [
+            "Assumes English walnuts",
+            "Assumes enriched bleached wheat flour",
+            "Assumes raw whole chicken egg",
+            "Assumes salted butter",
+            "Assumes table salt",
+            "Unspecified count assumes large portion"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "1 cup butter, softened",
+                "ingredient": "butter",
+                "fdc_id": 173410,
+                "usda_description": "Butter, salted",
+                "grams": 227.0,
+                "grams_min": 227.0,
+                "grams_max": 227.0,
+                "assumptions": [
+                    "Assumes salted butter"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 1627.59,
+                    "protein": 1.9295,
+                    "carbohydrates": 0.1362,
+                    "fat": 184.11970000000002,
+                    "fiber": 0.0,
+                    "sodium": 1459.61
+                },
+                "nutrients_min": {
+                    "calories": 1627.59,
+                    "protein": 1.9295,
+                    "carbohydrates": 0.1362,
+                    "fat": 184.11970000000002,
+                    "fiber": 0.0,
+                    "sodium": 1459.61
+                },
+                "nutrients_max": {
+                    "calories": 1627.59,
+                    "protein": 1.9295,
+                    "carbohydrates": 0.1362,
+                    "fat": 184.11970000000002,
+                    "fiber": 0.0,
+                    "sodium": 1459.61
+                }
+            },
+            {
+                "raw_ingredient": "1 cup white sugar",
+                "ingredient": "white sugar",
+                "fdc_id": 169655,
+                "usda_description": "Sugars, granulated",
+                "grams": 200.0,
+                "grams_min": 200.0,
+                "grams_max": 200.0,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 774.0,
+                    "protein": 0.0,
+                    "carbohydrates": 199.96,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 2.0
+                },
+                "nutrients_min": {
+                    "calories": 774.0,
+                    "protein": 0.0,
+                    "carbohydrates": 199.96,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 2.0
+                },
+                "nutrients_max": {
+                    "calories": 774.0,
+                    "protein": 0.0,
+                    "carbohydrates": 199.96,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 2.0
+                }
+            },
+            {
+                "raw_ingredient": "1 cup packed brown sugar",
+                "ingredient": "packed brown sugar",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "2 eggs",
+                "ingredient": "eggs",
+                "fdc_id": 171287,
+                "usda_description": "Egg, whole, raw, fresh",
+                "grams": 100.0,
+                "grams_min": 100.0,
+                "grams_max": 100.0,
+                "assumptions": [
+                    "Assumes raw whole chicken egg",
+                    "Unspecified count assumes large portion"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_min": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                },
+                "nutrients_max": {
+                    "calories": 143.0,
+                    "protein": 12.56,
+                    "carbohydrates": 0.72,
+                    "fat": 9.51,
+                    "fiber": 0.0,
+                    "sodium": 142.0
+                }
+            },
+            {
+                "raw_ingredient": "2 teaspoons vanilla extract",
+                "ingredient": "vanilla extract",
+                "fdc_id": 173471,
+                "usda_description": "Vanilla extract",
+                "grams": 8.4,
+                "grams_min": 8.4,
+                "grams_max": 8.4,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 24.192000000000004,
+                    "protein": 0.00504,
+                    "carbohydrates": 1.0626,
+                    "fat": 0.00504,
+                    "fiber": 0.0,
+                    "sodium": 0.7560000000000001
+                },
+                "nutrients_min": {
+                    "calories": 24.192000000000004,
+                    "protein": 0.00504,
+                    "carbohydrates": 1.0626,
+                    "fat": 0.00504,
+                    "fiber": 0.0,
+                    "sodium": 0.7560000000000001
+                },
+                "nutrients_max": {
+                    "calories": 24.192000000000004,
+                    "protein": 0.00504,
+                    "carbohydrates": 1.0626,
+                    "fat": 0.00504,
+                    "fiber": 0.0,
+                    "sodium": 0.7560000000000001
+                }
+            },
+            {
+                "raw_ingredient": "3 cups all-purpose flour",
+                "ingredient": "all-purpose flour",
+                "fdc_id": 168894,
+                "usda_description": "Wheat flour, white, all-purpose, enriched, bleached",
+                "grams": 375.0,
+                "grams_min": 375.0,
+                "grams_max": 375.0,
+                "assumptions": [
+                    "Assumes enriched bleached wheat flour"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 1365.0,
+                    "protein": 38.7375,
+                    "carbohydrates": 286.1625,
+                    "fat": 3.675,
+                    "fiber": 10.125000000000002,
+                    "sodium": 7.5
+                },
+                "nutrients_min": {
+                    "calories": 1365.0,
+                    "protein": 38.7375,
+                    "carbohydrates": 286.1625,
+                    "fat": 3.675,
+                    "fiber": 10.125000000000002,
+                    "sodium": 7.5
+                },
+                "nutrients_max": {
+                    "calories": 1365.0,
+                    "protein": 38.7375,
+                    "carbohydrates": 286.1625,
+                    "fat": 3.675,
+                    "fiber": 10.125000000000002,
+                    "sodium": 7.5
+                }
+            },
+            {
+                "raw_ingredient": "1 teaspoon baking soda",
+                "ingredient": "baking soda",
+                "fdc_id": 175040,
+                "usda_description": "Leavening agents, baking soda",
+                "grams": 4.6,
+                "grams_min": 4.6,
+                "grams_max": 4.6,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1258.56
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1258.56
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1258.56
+                }
+            },
+            {
+                "raw_ingredient": "2 teaspoons hot water",
+                "ingredient": "hot water",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1/2 teaspoon salt",
+                "ingredient": "salt",
+                "fdc_id": 173468,
+                "usda_description": "Salt, table",
+                "grams": 3.0,
+                "grams_min": 3.0,
+                "grams_max": 3.0,
+                "assumptions": [
+                    "Assumes table salt"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1162.74
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1162.74
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 1162.74
+                }
+            },
+            {
+                "raw_ingredient": "2 cups semisweet chocolate chips",
+                "ingredient": "semisweet chocolate chips",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 cup chopped walnuts",
+                "ingredient": "walnuts",
+                "fdc_id": 170187,
+                "usda_description": "Nuts, walnuts, english",
+                "grams": 117.0,
+                "grams_min": 117.0,
+                "grams_max": 117.0,
+                "assumptions": [
+                    "Assumes English walnuts"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 765.18,
+                    "protein": 17.819100000000002,
+                    "carbohydrates": 16.0407,
+                    "fat": 76.2957,
+                    "fiber": 7.8389999999999995,
+                    "sodium": 2.34
+                },
+                "nutrients_min": {
+                    "calories": 765.18,
+                    "protein": 17.819100000000002,
+                    "carbohydrates": 16.0407,
+                    "fat": 76.2957,
+                    "fiber": 7.8389999999999995,
+                    "sodium": 2.34
+                },
+                "nutrients_max": {
+                    "calories": 765.18,
+                    "protein": 17.819100000000002,
+                    "carbohydrates": 16.0407,
+                    "fat": 76.2957,
+                    "fiber": 7.8389999999999995,
+                    "sodium": 2.34
+                }
+            }
+        ],
+        "recipe_id": 4,
+        "title": "Best Chocolate Chip Cookies"
+    },
+    {
+        "status": "partial_estimate",
+        "total_ingredients": 13,
+        "resolved_ingredients": 6,
+        "range_ingredients": 0,
+        "unresolved_ingredients": 7,
+        "ingredient_coverage": 0.46153846153846156,
+        "nutrient_coverage": {
+            "calories": 0.46153846153846156,
+            "protein": 0.46153846153846156,
+            "carbohydrates": 0.46153846153846156,
+            "fat": 0.46153846153846156,
+            "fiber": 0.46153846153846156,
+            "sodium": 0.46153846153846156
+        },
+        "totals": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "nutrient_ranges": {
+            "calories": null,
+            "protein": null,
+            "carbohydrates": null,
+            "fat": null,
+            "fiber": null,
+            "sodium": null
+        },
+        "partial_totals": {
+            "calories": {
+                "minimum": 1750.94125055,
+                "maximum": 1750.94125055
+            },
+            "protein": {
+                "minimum": 73.21002125950001,
+                "maximum": 73.21002125950001
+            },
+            "carbohydrates": {
+                "minimum": 49.0644051845,
+                "maximum": 49.0644051845
+            },
+            "fat": {
+                "minimum": 141.6037867235,
+                "maximum": 141.6037867235
+            },
+            "fiber": {
+                "minimum": 0.49461250000000007,
+                "maximum": 0.49461250000000007
+            },
+            "sodium": {
+                "minimum": 2690.2430880500006,
+                "maximum": 2690.2430880500006
+            }
+        },
+        "servings": null,
+        "per_serving": null,
+        "unresolved": [
+            {
+                "ingredient": "8 ounces whole wheat rotini pasta",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "3 cups fresh broccoli florets",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "1 medium onion, chopped",
+                "reason": "No portion matches preparation"
+            },
+            {
+                "ingredient": "3 cloves garlic, minced",
+                "reason": "No portion matches preparation"
+            },
+            {
+                "ingredient": "4 ounces reduced-fat cream cheese, cubed and softened",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "1/2 cup fine dry Italian-seasoned bread crumbs",
+                "reason": "No controlled USDA mapping"
+            },
+            {
+                "ingredient": "Reynolds Wrap® Non Stick Aluminum Foil",
+                "reason": "No explicit numerical quantity"
+            }
+        ],
+        "assumptions": [
+            "Assumes enriched bleached wheat flour",
+            "Assumes raw garlic",
+            "Assumes raw onion",
+            "Assumes regular full-fat cheddar",
+            "Assumes salted butter",
+            "Assumes table salt",
+            "Assumes whole milk",
+            "Uses 240 ml cup, 15 ml tbsp and 5 ml tsp convention"
+        ],
+        "ingredient_details": [
+            {
+                "raw_ingredient": "8 ounces whole wheat rotini pasta",
+                "ingredient": "whole wheat rotini pasta",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": 226.796185,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "3 cups fresh broccoli florets",
+                "ingredient": "fresh broccoli florets",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1 medium onion, chopped",
+                "ingredient": "onion",
+                "fdc_id": 170000,
+                "usda_description": "Onions, raw",
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [
+                    "Assumes raw onion"
+                ],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No portion matches preparation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "3 cloves garlic, minced",
+                "ingredient": "garlic",
+                "fdc_id": 169230,
+                "usda_description": "Garlic, raw",
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [
+                    "Assumes raw garlic"
+                ],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No portion matches preparation",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "4 tablespoons butter, divided",
+                "ingredient": "butter",
+                "fdc_id": 173410,
+                "usda_description": "Butter, salted",
+                "grams": 56.8,
+                "grams_min": 56.8,
+                "grams_max": 56.8,
+                "assumptions": [
+                    "Assumes salted butter"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 407.256,
+                    "protein": 0.48279999999999995,
+                    "carbohydrates": 0.03408,
+                    "fat": 46.070479999999996,
+                    "fiber": 0.0,
+                    "sodium": 365.224
+                },
+                "nutrients_min": {
+                    "calories": 407.256,
+                    "protein": 0.48279999999999995,
+                    "carbohydrates": 0.03408,
+                    "fat": 46.070479999999996,
+                    "fiber": 0.0,
+                    "sodium": 365.224
+                },
+                "nutrients_max": {
+                    "calories": 407.256,
+                    "protein": 0.48279999999999995,
+                    "carbohydrates": 0.03408,
+                    "fat": 46.070479999999996,
+                    "fiber": 0.0,
+                    "sodium": 365.224
+                }
+            },
+            {
+                "raw_ingredient": "2 tablespoons all-purpose flour",
+                "ingredient": "all-purpose flour",
+                "fdc_id": 168894,
+                "usda_description": "Wheat flour, white, all-purpose, enriched, bleached",
+                "grams": 15.625000000000002,
+                "grams_min": 15.625000000000002,
+                "grams_max": 15.625000000000002,
+                "assumptions": [
+                    "Assumes enriched bleached wheat flour",
+                    "Uses 240 ml cup, 15 ml tbsp and 5 ml tsp convention"
+                ],
+                "conversion_source": "USDA-derived volume conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 56.87500000000001,
+                    "protein": 1.6140625000000002,
+                    "carbohydrates": 11.923437500000002,
+                    "fat": 0.153125,
+                    "fiber": 0.42187500000000006,
+                    "sodium": 0.31250000000000006
+                },
+                "nutrients_min": {
+                    "calories": 56.87500000000001,
+                    "protein": 1.6140625000000002,
+                    "carbohydrates": 11.923437500000002,
+                    "fat": 0.153125,
+                    "fiber": 0.42187500000000006,
+                    "sodium": 0.31250000000000006
+                },
+                "nutrients_max": {
+                    "calories": 56.87500000000001,
+                    "protein": 1.6140625000000002,
+                    "carbohydrates": 11.923437500000002,
+                    "fat": 0.153125,
+                    "fiber": 0.42187500000000006,
+                    "sodium": 0.31250000000000006
+                }
+            },
+            {
+                "raw_ingredient": "1/4 teaspoon salt",
+                "ingredient": "salt",
+                "fdc_id": 173468,
+                "usda_description": "Salt, table",
+                "grams": 1.5,
+                "grams_min": 1.5,
+                "grams_max": 1.5,
+                "assumptions": [
+                    "Assumes table salt"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 581.37
+                },
+                "nutrients_min": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 581.37
+                },
+                "nutrients_max": {
+                    "calories": 0.0,
+                    "protein": 0.0,
+                    "carbohydrates": 0.0,
+                    "fat": 0.0,
+                    "fiber": 0.0,
+                    "sodium": 581.37
+                }
+            },
+            {
+                "raw_ingredient": "1/8 teaspoon ground black pepper",
+                "ingredient": "ground black pepper",
+                "fdc_id": 170931,
+                "usda_description": "Spices, pepper, black",
+                "grams": 0.2875,
+                "grams_min": 0.2875,
+                "grams_max": 0.2875,
+                "assumptions": [],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 0.721625,
+                    "protein": 0.02987125,
+                    "carbohydrates": 0.18385625,
+                    "fat": 0.009372499999999999,
+                    "fiber": 0.0727375,
+                    "sodium": 0.0575
+                },
+                "nutrients_min": {
+                    "calories": 0.721625,
+                    "protein": 0.02987125,
+                    "carbohydrates": 0.18385625,
+                    "fat": 0.009372499999999999,
+                    "fiber": 0.0727375,
+                    "sodium": 0.0575
+                },
+                "nutrients_max": {
+                    "calories": 0.721625,
+                    "protein": 0.02987125,
+                    "carbohydrates": 0.18385625,
+                    "fat": 0.009372499999999999,
+                    "fiber": 0.0727375,
+                    "sodium": 0.0575
+                }
+            },
+            {
+                "raw_ingredient": "2 1/2 cups milk",
+                "ingredient": "milk",
+                "fdc_id": 171265,
+                "usda_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+                "grams": 610.0,
+                "grams_min": 610.0,
+                "grams_max": 610.0,
+                "assumptions": [
+                    "Assumes whole milk"
+                ],
+                "conversion_source": "USDA portion weight",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 372.1,
+                    "protein": 19.215,
+                    "carbohydrates": 29.28,
+                    "fat": 19.825,
+                    "fiber": 0.0,
+                    "sodium": 262.3
+                },
+                "nutrients_min": {
+                    "calories": 372.1,
+                    "protein": 19.215,
+                    "carbohydrates": 29.28,
+                    "fat": 19.825,
+                    "fiber": 0.0,
+                    "sodium": 262.3
+                },
+                "nutrients_max": {
+                    "calories": 372.1,
+                    "protein": 19.215,
+                    "carbohydrates": 29.28,
+                    "fat": 19.825,
+                    "fiber": 0.0,
+                    "sodium": 262.3
+                }
+            },
+            {
+                "raw_ingredient": "8 ounces Cheddar cheese, shredded",
+                "ingredient": "cheddar cheese",
+                "fdc_id": 173414,
+                "usda_description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+                "grams": 226.796185,
+                "grams_min": 226.796185,
+                "grams_max": 226.796185,
+                "assumptions": [
+                    "Assumes regular full-fat cheddar"
+                ],
+                "conversion_source": "Standard mass conversion",
+                "status": "resolved",
+                "reason": null,
+                "nutrients": {
+                    "calories": 913.98862555,
+                    "protein": 51.86828750950001,
+                    "carbohydrates": 7.643031434500001,
+                    "fat": 75.54580922350002,
+                    "fiber": 0.0,
+                    "sodium": 1480.9790880500002
+                },
+                "nutrients_min": {
+                    "calories": 913.98862555,
+                    "protein": 51.86828750950001,
+                    "carbohydrates": 7.643031434500001,
+                    "fat": 75.54580922350002,
+                    "fiber": 0.0,
+                    "sodium": 1480.9790880500002
+                },
+                "nutrients_max": {
+                    "calories": 913.98862555,
+                    "protein": 51.86828750950001,
+                    "carbohydrates": 7.643031434500001,
+                    "fat": 75.54580922350002,
+                    "fiber": 0.0,
+                    "sodium": 1480.9790880500002
+                }
+            },
+            {
+                "raw_ingredient": "4 ounces reduced-fat cream cheese, cubed and softened",
+                "ingredient": "reduced-fat cream cheese, cubed and",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": 113.3980925,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "1/2 cup fine dry Italian-seasoned bread crumbs",
+                "ingredient": "fine dry italian-seasoned bread crumbs",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No controlled USDA mapping",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            },
+            {
+                "raw_ingredient": "Reynolds Wrap® Non Stick Aluminum Foil",
+                "ingredient": "reynolds wrap® non stick aluminum foil",
+                "fdc_id": null,
+                "usda_description": null,
+                "grams": null,
+                "grams_min": null,
+                "grams_max": null,
+                "assumptions": [],
+                "conversion_source": null,
+                "status": "unresolved",
+                "reason": "No explicit numerical quantity",
+                "nutrients": {},
+                "nutrients_min": {},
+                "nutrients_max": {}
+            }
+        ],
+        "recipe_id": 5,
+        "title": "Homemade Mac and Cheese Casserole"
+    }
+]

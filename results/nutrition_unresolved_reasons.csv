@@ -1,0 +1,16 @@
+reason,frequency
+No controlled USDA mapping,526755
+Parenthetical or alternative quantity requires additional interpretation,166693
+No explicit numerical quantity,99214
+No portion matches preparation,50500
+Quantity depends on preference,35061
+No verified default count portion,11861
+Nutritional proxy cannot provide reliable portion weight,10735
+No suitable USDA volume reference,10238
+Multiple USDA portion weights are possible,9707
+No matching USDA portion,7181
+Multiple quantities require interpretation,6304
+Preparation-specific portion requires clarification,4915
+Missing ingredient name,261
+Invalid quantity range,213
+Invalid quantity,11

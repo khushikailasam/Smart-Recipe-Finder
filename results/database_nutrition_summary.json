@@ -1,0 +1,17 @@
+{
+    "total_recipes": 121825,
+    "processed_recipes": 121825,
+    "complete_estimate": 254,
+    "complete_range_estimate": 2,
+    "partial_estimate": 101940,
+    "unavailable": 19629,
+    "total_ingredient_occurrences": 1254272,
+    "covered_ingredient_occurrences": 314623,
+    "mean_recipe_ingredient_coverage_percent": 24.867407044818517,
+    "ingredient_occurrence_coverage_percent": 25.08411253699357,
+    "complete_calorie_recipes": 256,
+    "complete_calorie_coverage_percent": 0.2101374923045352,
+    "per_serving_calorie_recipes": 0,
+    "invalid_partial_calorie_records": 0,
+    "execution_time_seconds": 109.80921630002558
+}

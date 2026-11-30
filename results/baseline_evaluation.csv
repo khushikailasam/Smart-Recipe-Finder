@@ -1,0 +1,21 @@
+query_id,ingredients,recommendations,query_match_ratio,recipe_coverage,jaccard_similarity,complete_query_match,complete_recipe_coverage,average_missing_ingredients,response_time_ms,top_recipe
+1,"tomato, onion, garlic, salt, olive oil",5,92.0,64.56349206349206,0.6075396825396825,60.0,0.0,2.6,4805.475000059232,Greek Green Beans
+2,"chicken, butter, garlic, onion",5,75.0,59.0,0.49142857142857144,0.0,0.0,2.2,5570.02229988575,Butter Fried Potatoes
+3,"egg, milk, sugar, all-purpose flour",5,85.0,87.0,0.74,40.0,40.0,0.6,5111.5820000413805,Norwegian Pancakes - Pannekaken
+4,"rice, carrot, onion, garlic",5,70.0,50.476190476190474,0.4014285714285714,0.0,0.0,3,4756.011500023305,Split Pea and Ham Soup II
+5,"pasta, tomato, cheese, olive oil",5,60.0,41.333333333333336,0.31047619047619046,0.0,0.0,3.8,2552.242700010538,Blue Cheese Crusted Tomatoes
+6,"potato, salt, butter",5,80.0,67.0,0.57,40.0,0.0,1.2,4726.837999885902,Hash Browns
+7,"banana, milk, sugar",5,80.0,58.57142857142856,0.4857142857142857,40.0,0.0,2,2665.650099981576,Creamy Banana Ice Cream
+8,"bread, egg, milk, butter",5,75.0,72.0,0.58,0.0,0.0,1.2,3849.5291001163423,Quick and Easy Yorkshire Pudding
+9,"mushroom, garlic, butter, onion",5,80.0,67.33333333333333,0.5733333333333334,20.0,0.0,1.6,5402.570999925956,Pastachutta
+10,"spinach, garlic, olive oil",5,66.66666666666666,73.33333333333333,0.5333333333333333,0.0,20.0,0.8,4574.854200007394,Garlic Confit
+11,"chickpeas, lemon juice, garlic, olive oil",5,70.0,68.0,0.5,0.0,20.0,1.6,5012.348299846053,Garlic Confit
+12,"carrot, potato, onion, salt",5,90.0,49.77777777777778,0.46349206349206346,60.0,0.0,3.8,5321.0750001017,Sasser Family Oven Stew
+13,"apple, sugar, ground cinnamon",5,66.66666666666666,56.666666666666664,0.44,0.0,0.0,1.6,2458.4930001292378,Cinnamon Apples
+14,"chicken breast, lemon juice, garlic, salt",5,75.0,60.0,0.5,0.0,0.0,2,6709.80289997533,Easy Grilled Chicken Teriyaki
+15,"egg, cheese, onion, butter",5,75.0,50.0,0.42857142857142855,0.0,0.0,3,4919.079500017688,Onion Quiche
+16,"rice, egg, soy sauce, green onion",5,65.0,47.5,0.36666666666666664,20.0,0.0,3,3335.3955999482423,Lemony Egg Soup
+17,"tomato, cucumber, onion, lemon juice",5,65.0,55.23809523809524,0.4064285714285714,0.0,0.0,2.4,3476.7940000165254,Tomato Cucumber Salad
+18,"all-purpose flour, butter, sugar, egg",5,85.0,71.66666666666667,0.6266666666666666,40.0,0.0,1.4,5604.649199871346,Pebber Nodder (Danish Christmas Cookies)
+19,"milk, heavy cream, sugar, vanilla extract",5,80.0,71.42857142857143,0.5942857142857143,20.0,0.0,1.4,3957.9783000517637,Gelato
+20,"broccoli, garlic, salt, olive oil",5,70.0,74.0,0.54,0.0,20.0,1.2,7053.96130005829,Puerto Rican Garlic Marinade

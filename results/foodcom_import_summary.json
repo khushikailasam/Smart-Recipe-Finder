@@ -1,0 +1,11 @@
+{
+    "raw_recipes": 231637,
+    "imported_recipes": 231354,
+    "ingredient_entries": 2094988,
+    "recipes_with_calories": 231354,
+    "invalid_recipes": 283,
+    "interactions_processed": 1132367,
+    "valid_ratings": 1070686,
+    "calorie_availability_percent": 100.0,
+    "execution_time_seconds": 143.95277069997974
+}
